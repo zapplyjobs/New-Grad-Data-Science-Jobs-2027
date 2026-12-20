@@ -16,8 +16,8 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-595-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-201-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-596-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-202-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
   <img src="https://img.shields.io/badge/Companies-220-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -200,13 +200,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012796?utm_source=zapply) |
 | **Nelnet** | Data Analyst I - Consumer Loan Analytics | Lincoln, NE | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Data-Analyst-I---Consumer-Loan-Analytics_R23491?utm_source=zapply) |
 | **Moog** | Intern, IT Computer Science - Data Analytics | Buffalo, NY | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Technical-Development_R20404?utm_source=zapply) |
 | **Guidehouse** | Data Analytics and Visualization Consultant | VA Arlington | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Data-Analytics-and-Visualization-Consultant_47061?utm_source=zapply) |
 | **Shield AI** | Geotypical Production Modeler | San Mateo, CA, US | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/911f0252-2b5c-4aaf-a2d6-d4c0b1e567fe?utm_source=zapply) |
 | **Capital One** | Data Analysis Manager - Analytics & Transformation | McLean, VA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Analysis-Manager---Analytics---Transformation_R248275-2?utm_source=zapply) |
+| **The Hartford** | Consultant Performance Analytics – General Liability | United States - Remote | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627?utm_source=zapply) |
 | **Bloom Energy** | Procurement Data Analyst Intern | San Jose, California | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply) |
 | **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000167091189?utm_source=zapply) |
-| **The Hartford** | Consultant Performance Analytics – General Liability | United States - Remote | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627?utm_source=zapply) |
-| **Freddie Mac** | Software Engineering and Data Intern - Summer 2027 | McLean, VA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=zapply) |
 | **Crowe** | Data Analytics Developer Intern | Chicago IL USA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041?utm_source=zapply) |
 | **Microsoft** | Applied Sciences INTERN | United States | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393556917519?utm_source=zapply) |
 | **Edgehog Trading** | Quantitative Researcher | Chicago, IL | First seen 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/edgehog-trading/jobs/c4f02fab-2aa4-4ec5-8b63-9ccb4b0ab819?utm_source=zapply) |
@@ -241,6 +241,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AeroVironment** | Data Analytics and GenAI Intern | Albuquerque, NM | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=zapply) |
 | **ASML** | Internship – Production Data Analyst | Wilton, CT, USA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884?utm_source=zapply) |
 | **Bristol Myers Squibb** | Summer Intern, Computational Genomics & Bioinformatics | Cambridge Crossing - MA - US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Manufacturing Sciences & Technology (MS&T) | Norwood, Massachusetts, Drug... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250?utm_source=zapply) |
 | **Lilly USA** | Advanced Intelligence PhD Quantum Computing Simulation Internship | US, Indianapolis IN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Quantum-Computing-Simulation-Internship_R-116775?utm_source=zapply) |
 | **Amentum** | Program Manager – Data Analytics | VA-McLean | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-McLean/Program-Manager---Data-Analytics_R0162952?utm_source=zapply) |
 | **Leidos** | Alternate McMurdo Winter Research Associate | 6314 Remote/Teleworker US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Alternate-McMurdo-Winter-Research-Associate_R-00195491?utm_source=zapply) |
@@ -275,7 +276,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Nissan** | People Analytics Intern - Summer 2027 - Franklin, TN | Franklin, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301?utm_source=zapply) |
 | **Nissan** | Manufacturing Digital Data Intern - Summer 2027 - Decherd, TN | Decherd, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Decherd-Tennessee---United-States-of-America/Manufacturing-Digital-Data-Intern---Summer-2027---Decherd--TN_R00214881?utm_source=zapply) |
 | **Cboe** | Quant & Data Analytics Intern | Chicago, IL | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Quant---Data-Analytics-Intern_R-4708?utm_source=zapply) |
-| **Applied Materials** | Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA) | Santa Clara,CA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -538,7 +538,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 595 current opportunities from 220 companies**
+**🎯 596 current opportunities from 220 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
