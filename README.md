@@ -66,7 +66,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.airbnb.com/positions/8506861?gh_jid=8506861&utm_source=zapply) |
-| **Meta** | Research Scientist Intern, Soft Materials | Redmond, Washington, United States | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1086502401129423/?utm_source=zapply) |
+| **Meta** | Research Scientist Intern, Soft Materials | Redmond, Washington, United States | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1086502401129423/?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Asc - Early Career | Littleton, CO | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477266627?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering - Early Career | Littleton, CO | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477304747?utm_source=zapply) |
 | **Leidos** | Network Orchestration and Analytics Engineering Intern | 6314 Remote/Teleworker US | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply) |
