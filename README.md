@@ -317,7 +317,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA, United States | First seen 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293242?utm_source=zapply) |
+| **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293242?utm_source=zapply) |
 | **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Mountain View, California | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) |
 | **State Street** | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Boston Massachusetts | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=zapply) |
 | **Proofpoint** | AI Engineer Intern | California | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/California/AI-Engineer-Intern-Role_R15172-1?utm_source=zapply) |
