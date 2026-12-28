@@ -18,7 +18,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Data%20Science%20Jobs-107-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-30-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-35-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-34-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -113,11 +113,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012796?utm_source=zapply) |
 | **Vertiv** | Sales Data Analytics Specialist | Westerville, OH, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20292813?utm_source=zapply) |
 | **Shield AI** | Geotypical Production Modeler | San Mateo, CA, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/911f0252-2b5c-4aaf-a2d6-d4c0b1e567fe?utm_source=zapply) |
-| **Nelnet** | Data Analyst I - Consumer Loan Analytics | Lincoln, NE | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Data-Analyst-I---Consumer-Loan-Analytics_R23491?utm_source=zapply) |
 | **Guidehouse** | Data Analytics and Visualization Consultant | VA Arlington | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Data-Analytics-and-Visualization-Consultant_47061?utm_source=zapply) |
+| **Nelnet** | Data Analyst I - Consumer Loan Analytics | Lincoln, NE | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Data-Analyst-I---Consumer-Loan-Analytics_R23491?utm_source=zapply) |
 | **Fluor** | Procedure Writer | Greenville, US-SC, United States | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557614719?utm_source=zapply) |
 | **IMC Trading** | Quantitative Researcher | Chicago, United States | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4987748101?utm_source=zapply) |
-| **Accenture Federal Services** | SAP Data Migration Consultant - 100% onsite in St. Louis, MO | St. Louis, MO | 2026-10-16 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4722622006?gh_jid=4722622006&utm_source=zapply) |
 | **IMC Trading** | Graduate Quantitative Researcher (PhD) | Chicago, United States | 2026-07-01 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101?utm_source=zapply) |
 | **IMC Trading** | Graduate Quantitative Researcher (BS/MS) | Chicago, United States | 2026-07-01 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101?utm_source=zapply) |
 | **Point72** | Quantitative Researcher - Macro | New York | 2024-08-15 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/point72/jobs/7297612002?gh_jid=7297612002&utm_source=zapply) |
@@ -235,7 +234,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 107 current opportunities from 35 companies**
+**🎯 107 current opportunities from 34 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
