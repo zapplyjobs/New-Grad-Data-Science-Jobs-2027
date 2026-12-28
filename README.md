@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017639836?utm_source=zapply) |
+| **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017639836?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Sr | Littleton, CO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478573299?utm_source=zapply) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7668365756950137141?utm_source=zapply) |
 | **ByteDance** | Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start (PhD) | San Jose, California | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7698902624389482757?utm_source=zapply) |
@@ -99,7 +99,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ByteDance** | Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) | San Jose, California | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7671103763276663045?utm_source=zapply) |
 | **Harvard University** | Biostatistician I | Boston, MA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017611446?utm_source=zapply) |
 | **Agile Defense** | Data, Analytics & AI - Future Opportunities | Tampa, FL | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/agile-defense/d43caa2c-befb-464c-ab0d-cf4d1498ee8d?utm_source=zapply) |
-| **Anthropic** | Technical Incident Manager, Safeguards | Boston, MA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/anthropic/jobs/5518005008?utm_source=zapply) |
+| **Anthropic** | Technical Incident Manager, Safeguards | Boston, MA | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/anthropic/jobs/5518005008?utm_source=zapply) |
 | **Highmark Health** | Data Coordinator Transplant Services / SEIU - D | Pittsburgh PA, 15212 | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Data-Coordinator-Transplant-Services---SEIU---D_J293199?utm_source=zapply) |
 | **GDIT** | Junior Intelligence Analyst - Onsite - Active Top Secret required | USA VA Vienna | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Vienna/Junior-Intelligence-Analyst---Onsite---Active-Top-Secret-required_RQ234161-1?utm_source=zapply) |
 | **Capital One** | Manager, Data Analysis - Card | McLean, VA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Data-Analysis---Card_R1008091-1?utm_source=zapply) |
@@ -134,7 +134,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Guidehouse** | Data Visualization Specialist | VA, Springfield | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
+| **Guidehouse** | Data Visualization Specialist | VA, Springfield | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
