@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-126-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-125-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-32-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-47-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,8 +66,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017639836?utm_source=zapply) |
-| **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
+| **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
 | **Meta** | Data Scientist | Menlo Park, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1443966497808163/?utm_source=zapply) |
 | **Meta** | Data Scientist, Analytics | New York, New York, United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/29552755241001704/?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Sr | Littleton, CO | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478573299?utm_source=zapply) |
@@ -80,7 +80,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Machine Learning Engineer, Ads | Palo Alto, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002&utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering - E2 | Sunnyvale, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478460101?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Asc - Early Career | Littleton, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477304546?utm_source=zapply) |
-| **Qualcomm** | Associate Data Scientist_Supply Chain Analytics & AI | San Diego, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722813261?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1?utm_source=zapply) |
 | **AstraZeneca** | Scientist - Drug Discovery (AI/ML) | Gaithersburg - MD | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968?utm_source=zapply) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | Work At Home-New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1134036?utm_source=zapply) |
@@ -127,7 +126,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Boeing** | Associate Support Engineering Data Specialist (Support Engineering Data) | USA - Mesa, AZ | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Associate-Support-Engineering-Data-Specialist--Support-Engineering-Data-_JR2026530309-1?utm_source=zapply) |
 | **CVS Health** | Analytic Services - Analyst | Work At Home Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Illinois/Analytic-Services---Analyst_R1126327?utm_source=zapply) |
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012766?utm_source=zapply) |
-| **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012796?utm_source=zapply) |
+| **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012796?utm_source=zapply) |
 | **Fluor** | Procedure Writer | Greenville, US-SC, United States | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557614719?utm_source=zapply) |
 | **IMC Trading** | Quantitative Researcher | Chicago, United States | 2026-10-30 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4987748101?utm_source=zapply) |
 | **Akuna Capital** | Junior Quantitative Researcher | Chicago, IL | 2026-07-13 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541&utm_source=zapply) |
@@ -263,7 +262,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 126 current opportunities from 47 companies**
+**🎯 125 current opportunities from 46 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
