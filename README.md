@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-128-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-36-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-132-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-38-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Companies-49-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Guidehouse** | Junior Data Scientist | DC, Washington | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Junior-Data-Scientist_45736?utm_source=zapply) |
+| **Guidehouse** | Junior Data Scientist | DC, Washington | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Junior-Data-Scientist_45736?utm_source=zapply) |
 | **Guidehouse** | Junior Data Scientist | VA Arlington | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Junior-Data-Scientist_44323?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017639836?utm_source=zapply) |
@@ -82,9 +82,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Machine Learning Engineer, Ads | Palo Alto, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002&utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering - E2 | Sunnyvale, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478460101?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Asc - Early Career | Littleton, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477304546?utm_source=zapply) |
+| **Qualcomm** | Associate Data Scientist_Supply Chain Analytics & AI | San Diego, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446722813261?utm_source=zapply) |
 | **AstraZeneca** | Scientist - Drug Discovery (AI/ML) | Gaithersburg - MD | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1?utm_source=zapply) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | Work At Home-New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1134036?utm_source=zapply) |
+| **JPMorgan Chase** | Data Scientist – Process Intelligence Analytics | Plano, TX, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210788270?utm_source=zapply) |
 | **StubHub** | Analytics Engineer I - FinTech | New York, New York, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101?utm_source=zapply) |
 | **University System of New Hampshire** | Project Coordinator - Research Scientist I | University of New Hampshire – Main | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Project-Coordinator---Research-Scientist-I_JR10742?utm_source=zapply) |
 | **Leidos** | Electrochemical Research Scientist | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Pittsburgh-PA/Electrochemical-Research-Scientist_R-00199261-1?utm_source=zapply) |
@@ -107,8 +109,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Guidehouse** | Databricks Analytics Consultant | VA McLean | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Databricks-Analytics-Consultant_45347?utm_source=zapply) |
-| **Lyft** | Analytics Manager | New York, NY | 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002&utm_source=zapply) |
+| **Guidehouse** | Databricks Analytics Consultant | VA McLean | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Databricks-Analytics-Consultant_45347?utm_source=zapply) |
+| **Lyft** | Analytics Manager | New York, NY | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002&utm_source=zapply) |
 | **Guidehouse** | Junior Data Analyst & Dashboard Developer | VA, Arlington | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Data-Analyst--Dashboard-Developer-_42823-1?utm_source=zapply) |
 | **Guidehouse** | Data Analytics Consultant | DC, Washington | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Data-Analytics-Consultant_43249?utm_source=zapply) |
 | **Accenture Federal Services** | Google Analytics Subject Matter Expert | Washington, DC | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006&utm_source=zapply) |
@@ -126,9 +128,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Anthropic** | Technical Incident Manager, Safeguards | Boston, MA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/anthropic/jobs/5518005008?utm_source=zapply) |
 | **Highmark Health** | Data Coordinator Transplant Services / SEIU - D | Pittsburgh PA, 15212 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Data-Coordinator-Transplant-Services---SEIU---D_J293199?utm_source=zapply) |
 | **Bosch Group** | Demand Planning Manager | Mount Prospect, IL | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168576375?utm_source=zapply) |
+| **JPMorgan Chase** | Quant Analytics \[Multiple Positions Available\] | Chicago, IL, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210816650?utm_source=zapply) |
 | **Millennium Management** | Quantitative Researcher | New York, New York, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mlp.eightfold.ai/careers/job/755960456965?utm_source=zapply) |
 | **Boeing** | Associate Support Engineering Data Specialist (Support Engineering Data) | USA - Mesa, AZ | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Associate-Support-Engineering-Data-Specialist--Support-Engineering-Data-_JR2026530309-1?utm_source=zapply) |
 | **Aerospace Corporation** | 2027 Space Enterprise Optimization Analyst | Chantilly, VA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Space-Enterprise-Optimization-Analyst_R017492?utm_source=zapply) |
+| **Sherwin-Williams** | AI Strategy & PMO Manager | Cleveland, OH, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631457?utm_source=zapply) |
 | **CVS Health** | Analytic Services - Analyst | Work At Home Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Illinois/Analytic-Services---Analyst_R1126327?utm_source=zapply) |
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012766?utm_source=zapply) |
 | **Lockheed Martin** | Data Analyst Asc - Early Career | Fort Worth, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478012796?utm_source=zapply) |
@@ -264,7 +268,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 128 current opportunities from 46 companies**
+**🎯 132 current opportunities from 49 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
