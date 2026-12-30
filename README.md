@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-128-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-36-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-130-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-38-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Companies-47-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -127,6 +127,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Highmark Health** | Data Coordinator Transplant Services / SEIU - D | Pittsburgh PA, 15212 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Data-Coordinator-Transplant-Services---SEIU---D_J293199?utm_source=zapply) |
 | **Bosch Group** | Demand Planning Manager | Mount Prospect, IL | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168576375?utm_source=zapply) |
 | **Millennium Management** | Quantitative Researcher | New York, New York, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mlp.eightfold.ai/careers/job/755960456965?utm_source=zapply) |
+| **Wash U** | Bioinformaticist - Psychiatry | Washington University Medical | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Bioinformaticist---Psychiatry_JR99321?utm_source=zapply) |
+| **Wash U** | Bioinformaticist - Neurology | Washington University Medical | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Bioinformaticist---Neurology_JR96763?utm_source=zapply) |
 | **Boeing** | Associate Support Engineering Data Specialist (Support Engineering Data) | USA - Mesa, AZ | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Associate-Support-Engineering-Data-Specialist--Support-Engineering-Data-_JR2026530309-1?utm_source=zapply) |
 | **Aerospace Corporation** | 2027 Space Enterprise Optimization Analyst | Chantilly, VA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Space-Enterprise-Optimization-Analyst_R017492?utm_source=zapply) |
 | **CVS Health** | Analytic Services - Analyst | Work At Home Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Illinois/Analytic-Services---Analyst_R1126327?utm_source=zapply) |
@@ -264,7 +266,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 128 current opportunities from 46 companies**
+**🎯 130 current opportunities from 47 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
