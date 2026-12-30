@@ -16,8 +16,8 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-123-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-33-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-124-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-34-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
   <img src="https://img.shields.io/badge/Companies-50-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
+| **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017667516?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
@@ -105,10 +105,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Auto-Owners Insurance** | Predictive Modeler | Lansing, MI | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler_R_1929?utm_source=zapply) |
-| **Booz Allen Hamilton** | Human Capital Data Analyst | Chantilly, VA | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Chantilly-VA/Human-Capital-Data-Analyst_R0244767?utm_source=zapply) |
-| **Amentum** | Group Manager, Basic and Applied Science | TX-Houston | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Group-Manager--Basic-and-Applied-Science_R0179257?utm_source=zapply) |
-| **Lyft** | Analytics Manager | New York, NY | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002&utm_source=zapply) |
+| **Auto-Owners Insurance** | Predictive Modeler | Lansing, MI | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler_R_1929?utm_source=zapply) |
+| **Booz Allen Hamilton** | Human Capital Data Analyst | Chantilly, VA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Chantilly-VA/Human-Capital-Data-Analyst_R0244767?utm_source=zapply) |
+| **Amentum** | Group Manager, Basic and Applied Science | TX-Houston | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Group-Manager--Basic-and-Applied-Science_R0179257?utm_source=zapply) |
+| **Lyft** | Analytics Manager | New York, NY | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002&utm_source=zapply) |
 | **UPS** | Finance Data Analytics Specialist (remote) | LOUISVILLE, Kentucky | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046712EXTERNALENGLOBAL/Finance-Data-Analytics-Specialist-remote?utm_source=zapply) |
 | **Guidehouse** | Databricks Analytics Consultant | VA McLean | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Databricks-Analytics-Consultant_45347?utm_source=zapply) |
 | **Accenture Federal Services** | Google Analytics Subject Matter Expert | Washington, DC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006&utm_source=zapply) |
@@ -117,6 +117,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **S&P Global** | IMPACT Graduate - Product | TX - HOUSTON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Product_333546-1?utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - Upstream | TX - HOUSTON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Upstream_333544-1?utm_source=zapply) |
 | **KeyBank** | Financial Crimes Reporting & Intelligence Analyst | Amherst, NY | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Amherst-NY/Financial-Crimes-Reporting---Intelligence-Analyst_R-43809?utm_source=zapply) |
+| **Goldman Sachs** | The Core Engineering, New York, Associate, Quantitative Engineering | New York, NY, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/180216?utm_source=zapply) |
 | **D. E. Shaw** | Quantitative Researcher | New York | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/quantitative-researcher-2636?utm_source=zapply) |
 | **ByteDance** | Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) | Seattle, Washington | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7672392998192154885?utm_source=zapply) |
 | **ByteDance** | Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7671103763276663045?utm_source=zapply) |
@@ -158,9 +159,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Wyetech** | Artificial Intelligence/Machine Learning 3 | Annapolis Junction, MD | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/x09UQikZSF/Artificial-IntelligenceMachine-Learning-3?utm_source=zapply) |
-| **Wyetech** | Artificial Intelligence Machine Learning Skill Level 3 | Annapolis Junction, MD | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/kHMk9einId/Artificial-Intelligence-Machine-Learning-Skill-Level-3?utm_source=zapply) |
-| **Wyetech** | Artificial Intelligence/Machine Learning 2 | Annapolis Junction, MD | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/wrtJDUt773/Artificial-IntelligenceMachine-Learning-2?utm_source=zapply) |
+| **Wyetech** | Artificial Intelligence/Machine Learning 3 | Annapolis Junction, MD | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/x09UQikZSF/Artificial-IntelligenceMachine-Learning-3?utm_source=zapply) |
+| **Wyetech** | Artificial Intelligence Machine Learning Skill Level 3 | Annapolis Junction, MD | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/kHMk9einId/Artificial-Intelligence-Machine-Learning-Skill-Level-3?utm_source=zapply) |
+| **Wyetech** | Artificial Intelligence/Machine Learning 2 | Annapolis Junction, MD | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/wrtJDUt773/Artificial-IntelligenceMachine-Learning-2?utm_source=zapply) |
 | **Micron Technology** | New College Grad - AI Engineer | Boise, ID - ID1 | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/AI-Engineer_JR108949?utm_source=zapply) |
 | **Google** | Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start | United States | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/123087196289671878?utm_source=zapply) |
 | **ByteDance** | Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7667685712993650997?utm_source=zapply) |
@@ -261,7 +262,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 123 current opportunities from 50 companies**
+**🎯 124 current opportunities from 50 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
