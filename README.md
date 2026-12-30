@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-129-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-127-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-35-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-45-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,10 +66,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Guidehouse** | Junior Data Scientist | DC, Washington | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Junior-Data-Scientist_45736?utm_source=zapply) |
-| **Guidehouse** | Junior Data Scientist | VA Arlington | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Junior-Data-Scientist_44323?utm_source=zapply) |
+| **Guidehouse** | Junior Data Scientist | VA Arlington | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Junior-Data-Scientist_44323?utm_source=zapply) |
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017639836?utm_source=zapply) |
-| **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
+| **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Meta** | Data Scientist | Menlo Park, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1443966497808163/?utm_source=zapply) |
 | **Meta** | Data Scientist, Analytics | New York, New York, United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/29552755241001704/?utm_source=zapply) |
 | **Lockheed Martin** | A/AI Machine Learning Engineering Sr | Littleton, CO | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478573299?utm_source=zapply) |
@@ -85,7 +85,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1?utm_source=zapply) |
 | **AstraZeneca** | Scientist - Drug Discovery (AI/ML) | Gaithersburg - MD | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968?utm_source=zapply) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | Work At Home-New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1134036?utm_source=zapply) |
-| **JPMorgan Chase** | Data Scientist – Process Intelligence Analytics | Plano, TX, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210788270?utm_source=zapply) |
 | **StubHub** | Analytics Engineer I - FinTech | New York, New York, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101?utm_source=zapply) |
 | **University System of New Hampshire** | Project Coordinator - Research Scientist I | University of New Hampshire – Main | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Project-Coordinator---Research-Scientist-I_JR10742?utm_source=zapply) |
 | **Leidos** | Electrochemical Research Scientist | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Pittsburgh-PA/Electrochemical-Research-Scientist_R-00199261-1?utm_source=zapply) |
@@ -114,10 +113,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Guidehouse** | Data Analytics Consultant | DC, Washington | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Data-Analytics-Consultant_43249?utm_source=zapply) |
 | **Accenture Federal Services** | Google Analytics Subject Matter Expert | Washington, DC | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006&utm_source=zapply) |
 | **Goldman Sachs** | Platform Solutions - Richardson - Associate, Data Analytics & Reporting - 10256392 | Richardson, TX, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/192320?utm_source=zapply) |
-| **KeyBank** | Financial Crimes Reporting & Intelligence Analyst | Amherst, NY | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Amherst-NY/Financial-Crimes-Reporting---Intelligence-Analyst_R-43809?utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - ETSS | TX - HOUSTON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2?utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - Product | TX - HOUSTON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Product_333546-1?utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - Upstream | TX - HOUSTON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Upstream_333544-1?utm_source=zapply) |
+| **KeyBank** | Financial Crimes Reporting & Intelligence Analyst | Amherst, NY | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Amherst-NY/Financial-Crimes-Reporting---Intelligence-Analyst_R-43809?utm_source=zapply) |
 | **D. E. Shaw** | Quantitative Researcher | New York | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/quantitative-researcher-2636?utm_source=zapply) |
 | **ByteDance** | Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) | Seattle, Washington | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7672392998192154885?utm_source=zapply) |
 | **ByteDance** | Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD) | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7671103763276663045?utm_source=zapply) |
@@ -150,7 +149,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Guidehouse** | Data Visualization Specialist | VA, Springfield | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
-| **JPMorgan Chase** | Risk Reporting Analyst | Tempe, AZ, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210809462?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -265,7 +263,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 129 current opportunities from 46 companies**
+**🎯 127 current opportunities from 45 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
