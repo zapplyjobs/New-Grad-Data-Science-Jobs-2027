@@ -142,7 +142,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **NTT Data** | Business Intelligence P11 | Newark, California | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
+| **NTT Data** | Business Intelligence P11 | Newark, California | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
 | **Guidehouse** | Data Visualization Specialist | VA, Springfield | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
