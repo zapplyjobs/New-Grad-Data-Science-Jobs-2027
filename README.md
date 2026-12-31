@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
+| **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017667516?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
@@ -105,11 +105,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Auto-Owners Insurance** | Predictive Modeler | Lansing, MI | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler_R_1929?utm_source=zapply) |
+| **Auto-Owners Insurance** | Predictive Modeler | Lansing, MI | 46m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler_R_1929?utm_source=zapply) |
 | **Booz Allen Hamilton** | Human Capital Data Analyst | Chantilly, VA | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Chantilly-VA/Human-Capital-Data-Analyst_R0244767?utm_source=zapply) |
+| **Guidehouse** | Databricks Analytics Consultant | VA McLean | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Databricks-Analytics-Consultant_45347?utm_source=zapply) |
 | **Lyft** | Analytics Manager | New York, NY | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002&utm_source=zapply) |
 | **UPS** | Finance Data Analytics Specialist (remote) | LOUISVILLE, Kentucky | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26046712EXTERNALENGLOBAL/Finance-Data-Analytics-Specialist-remote?utm_source=zapply) |
-| **Guidehouse** | Databricks Analytics Consultant | VA McLean | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Databricks-Analytics-Consultant_45347?utm_source=zapply) |
 | **Accenture Federal Services** | Google Analytics Subject Matter Expert | Washington, DC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006&utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - ETSS | TX - HOUSTON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2?utm_source=zapply) |
 | **S&P Global** | IMPACT Graduate - Product | TX - HOUSTON | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Product_333546-1?utm_source=zapply) |
@@ -145,7 +145,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **NTT Data** | Business Intelligence P11 | Newark, California | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
+| **NTT Data** | Business Intelligence P11 | Newark, California | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
 | **Guidehouse** | Data Visualization Specialist | VA, Springfield | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
