@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-117-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-118-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-31-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-45-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Booz Allen Hamilton** | Data Scientist | Langley AFB, VA | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Langley-AFB-VA/Data-Scientist_R0254141-1?utm_source=zapply) |
+| **Booz Allen Hamilton** | Data Scientist | Langley AFB, VA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Langley-AFB-VA/Data-Scientist_R0254141-1?utm_source=zapply) |
 | **Wellmark, Inc.** | Data Science Consultant | Des Moines, IA | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000169536154?utm_source=zapply) |
 | **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
 | **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017667516?utm_source=zapply) |
@@ -86,6 +86,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AstraZeneca** | Scientist - Drug Discovery (AI/ML) | Gaithersburg - MD | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1?utm_source=zapply) |
 | **CVS Health** | Data Scientist - Pharmacy Benefits | Work At Home-New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-New-Jersey/Data-Scientist---Pharmacy-Benefits_R1134036?utm_source=zapply) |
+| **JPMorgan Chase** | Data Scientist – Process Intelligence Analytics | Plano, TX, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210788270?utm_source=zapply) |
 | **Roblox** | \[2027\] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=zapply) |
 | **FanDuel** | Data Scientist (All Levels) | Jersey City, New Jersey, United... | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.fanduel.careers/open-positions?gh_jid=8471896&utm_source=zapply) |
 | **FanDuel** | Data Scientist, Risk | Jersey City, New Jersey, United... | 2026-10-27 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.fanduel.careers/open-positions?gh_jid=8303304&utm_source=zapply) |
@@ -255,7 +256,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 117 current opportunities from 45 companies**
+**🎯 118 current opportunities from 46 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
