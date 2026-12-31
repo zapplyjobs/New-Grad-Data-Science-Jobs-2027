@@ -16,8 +16,8 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-119-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-31-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-118-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-30-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
   <img src="https://img.shields.io/badge/Companies-46-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017667516?utm_source=zapply) |
+| **LLNL** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017667516?utm_source=zapply) |
 | **Wash U** | Executive Assistant I (Hybrid) – Office of Health Information and Data Science (OHIDS) | Washington University Medical | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Executive-Assistant-I--Hybrid----Office-of-Health-Information-and-Data-Science--OHIDS-_JR99439?utm_source=zapply) |
-| **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
+| **Home Depot** | Data Science Manager - Decision Analytics | STORE SUPPORT | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Science-Manager---Decision-Analytics_Req192204?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Meta** | Data Scientist | Menlo Park, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1443966497808163/?utm_source=zapply) |
 | **Meta** | Data Scientist, Analytics | New York, New York, United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/29552755241001704/?utm_source=zapply) |
@@ -125,7 +125,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Highmark Health** | Data Coordinator Transplant Services / SEIU - D | Pittsburgh PA, 15212 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Data-Coordinator-Transplant-Services---SEIU---D_J293199?utm_source=zapply) |
 | **Millennium Management** | Quantitative Researcher | New York, New York, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mlp.eightfold.ai/careers/job/755960456965?utm_source=zapply) |
 | **Fluor** | Procedure Writer | Greenville, US-SC, United States | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557614719?utm_source=zapply) |
-| **Millennium Management** | Quantitative Researcher | New York, New York, United... | 4w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mlp.eightfold.ai/careers/job/755960134858?utm_source=zapply) |
 | **IMC Trading** | Quantitative Researcher | Chicago, United States | 2026-10-30 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4987748101?utm_source=zapply) |
 | **Akuna Capital** | Junior Quantitative Researcher | Chicago, IL | 2026-07-13 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541&utm_source=zapply) |
 | **Point72** | Quantitative Researcher - Macro | New York | 2024-08-15 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/point72/jobs/7297612002?gh_jid=7297612002&utm_source=zapply) |
@@ -257,7 +256,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 119 current opportunities from 46 companies**
+**🎯 118 current opportunities from 46 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
