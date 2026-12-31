@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-120-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-118-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-31-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-48-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-47-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -88,7 +88,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **StubHub** | Analytics Engineer I - FinTech | New York, New York, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101?utm_source=zapply) |
 | **Roblox** | \[2027\] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=zapply) |
 | **FanDuel** | Data Scientist (All Levels) | Jersey City, New Jersey, United... | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.fanduel.careers/open-positions?gh_jid=8471896&utm_source=zapply) |
-| **Roblox** | \[2027\] Data Scientist - PhD Early Career - Safety | San Mateo, CA, United States | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8384186?gh_jid=8384186&utm_source=zapply) |
 | **FanDuel** | Data Scientist, Risk | Jersey City, New Jersey, United... | 2026-10-27 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.fanduel.careers/open-positions?gh_jid=8303304&utm_source=zapply) |
 | **DoorDash** | Applied Scientist, Experimentation — New Graduate PhD | California, CA | 2026-10-17 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/doordashusa/jobs/8294468?utm_source=zapply) |
 | **Air** | Forward Deployed Data Scientist | Arlington, Virginia, United States | 2026-01-30 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/air/jobs/4114929009?utm_source=zapply) |
@@ -168,7 +167,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tapestry** | 2027 PhD Resident, Machine Learning & Optimization | Mountain View, CA ( | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002?utm_source=zapply) |
 | **Meta** | Software Engineer, Machine Learning | Menlo Park, California, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/4613457905576736/?utm_source=zapply) |
 | **Google** | Software Engineering, AI/Machine Learning, Ask Advisor Sales | United States | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/143540492783493830?utm_source=zapply) |
-| **Apple** | AIML - Machine Learning Research | Cupertino | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research?utm_source=zapply) |
 | **Schonfeld** | AI Engineer (Junior/Senior) | New York, New York, United States | 2026-04-30 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/schonfeld/jobs/7843962?utm_source=zapply) |
 | **Point72** | Quantitative Researcher - Machine Learning | New York, London, or Hong Kong | 2025-06-04 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/point72/jobs/8023550002?gh_jid=8023550002&utm_source=zapply) |
 | **Point72** | Quantitative Researcher - Machine Learning | New York | 2024-08-15 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/point72/jobs/7297513002?gh_jid=7297513002&utm_source=zapply) |
@@ -258,7 +256,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 120 current opportunities from 48 companies**
+**🎯 118 current opportunities from 47 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
