@@ -16,9 +16,9 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-113-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
-  <img src="https://img.shields.io/badge/Data%20Analyst-29-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
-  <img src="https://img.shields.io/badge/Companies-43-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-112-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Analyst-28-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
+  <img src="https://img.shields.io/badge/Companies-42-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -126,7 +126,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Highmark Health** | Data Coordinator Transplant Services / SEIU - D | Pittsburgh PA, 15212 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Data-Coordinator-Transplant-Services---SEIU---D_J293199?utm_source=zapply) |
 | **GDIT** | Associate Intelligence Analyst – Active Secret or  Top Secret Clearance    - ONSITE | USA CA Tustin | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CA-Tustin---1382-Bell-Ave-CAC238/Junior-Strategic-Intelligence-Analyst-----ONSITE_RQ234530-1?utm_source=zapply) |
 | **GDIT** | Junior Intelligence Analyst - Onsite - Active Top Secret required | USA VA Vienna | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Vienna/Junior-Intelligence-Analyst---Onsite---Active-Top-Secret-required_RQ234161-1?utm_source=zapply) |
-| **JPMorgan Chase** | Quant Analytics \[Multiple Positions Available\] | Chicago, IL, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210816650?utm_source=zapply) |
 | **Fluor** | Procedure Writer | Greenville, US-SC, United States | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.fluor.com/careers/job/1099557614719?utm_source=zapply) |
 | **RVO Health** | Data Analyst, People Analytics | Remote- US | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rvohealth/jobs/4755621005?utm_source=zapply) |
 | **IMC Trading** | Quantitative Researcher | Chicago, United States | 2026-10-30 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4987748101?utm_source=zapply) |
@@ -142,7 +141,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **NTT Data** | Business Intelligence P11 | Newark, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
+| **NTT Data** | Business Intelligence P11 | Newark, California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.nttdata.com/global/en/job/8281/Business-Intelligence-P11?utm_source=zapply) |
 | **Guidehouse** | Data Visualization Specialist | VA, Springfield | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Springfield/Data-Visualization-Specialist_47709?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -158,7 +157,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wyetech** | Artificial Intelligence/Machine Learning 3 | Annapolis Junction, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/x09UQikZSF/Artificial-IntelligenceMachine-Learning-3?utm_source=zapply) |
 | **Wyetech** | Artificial Intelligence Machine Learning Skill Level 3 | Annapolis Junction, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/kHMk9einId/Artificial-Intelligence-Machine-Learning-Skill-Level-3?utm_source=zapply) |
 | **Wyetech** | Artificial Intelligence/Machine Learning 2 | Annapolis Junction, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/wrtJDUt773/Artificial-IntelligenceMachine-Learning-2?utm_source=zapply) |
-| **Micron Technology** | New College Grad - AI Engineer | Boise, ID - ID1 | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/AI-Engineer_JR108949?utm_source=zapply) |
+| **Micron Technology** | New College Grad - AI Engineer | Boise, ID - ID1 | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/AI-Engineer_JR108949?utm_source=zapply) |
 | **Google** | Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start | United States | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/123087196289671878?utm_source=zapply) |
 | **ByteDance** | Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start | San Jose, California | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7667685712993650997?utm_source=zapply) |
 | **ByteDance** | Machine Learning Backend Engineer Graduate (AML MLDev) - 2027 Start | San Jose, California | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7669791940490168629?utm_source=zapply) |
@@ -252,7 +251,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 113 current opportunities from 43 companies**
+**🎯 112 current opportunities from 42 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
