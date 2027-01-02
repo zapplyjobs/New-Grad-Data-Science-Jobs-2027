@@ -16,7 +16,7 @@
 <p align="center">🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-108-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
+  <img src="https://img.shields.io/badge/Data%20Science%20Jobs-107-3FB950?style=flat&logo=briefcase" height="30" alt="Data Science Jobs">
   <img src="https://img.shields.io/badge/Data%20Analyst-28-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Analyst">
   <img src="https://img.shields.io/badge/Companies-41-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -86,7 +86,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | A/AI Machine Learning Engineering Asc - Early Career | Littleton, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477266627?utm_source=zapply) |
 | **CVS Health** | Data Scientist - HEDIS Member Engagement | NY - New York | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Data-Scientist---HEDIS-Member-Engagement_R1135280?utm_source=zapply) |
 | **Amgen** | Associate Data Scientist | United States - Remote | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1?utm_source=zapply) |
-| **NVIDIA** | Research Scientist, Optics and Photonics - PhD New College Grad 2027 | US, CA, Santa Clara | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1?utm_source=zapply) |
 | **Lyft** | Data Scientist, Algorithms - Integrity & Identity | San Francisco, CA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002&utm_source=zapply) |
 | **Lyft** | Data Scientist, Algorithms - Pricing - Rider Engagement | San Francisco, CA | 2026-10-22 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002&utm_source=zapply) |
 | **DoorDash** | Applied Scientist, Experimentation — New Graduate PhD | California, CA | 2026-10-17 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/doordashusa/jobs/8294468?utm_source=zapply) |
@@ -248,7 +247,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 108 current opportunities from 41 companies**
+**🎯 107 current opportunities from 41 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
